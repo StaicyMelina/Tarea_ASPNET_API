@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "STARBUCKS.PERSISTENCE/1.0.0": {
+        "dependencies": {
+          "STARBUCKS.DOMAIN": "1.0.0"
+        },
+        "runtime": {
+          "STARBUCKS.PERSISTENCE.dll": {}
+        }
+      },
+      "STARBUCKS.DOMAIN/1.0.0": {
+        "runtime": {
+          "STARBUCKS.DOMAIN.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "STARBUCKS.PERSISTENCE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "STARBUCKS.DOMAIN/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

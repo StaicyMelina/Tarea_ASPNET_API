@@ -1,0 +1,7 @@
+//SE CAMBIA EL NUMERO DE LOCAL HOST DE UNO ALEATORIOA 5100
+@STARBUCKS.API_HostAddress = http://localhost:5100 
+
+GET {{ STARBUCKS.API_HostAddress }}/weatherforecast/
+Accept: application/json
+
+###

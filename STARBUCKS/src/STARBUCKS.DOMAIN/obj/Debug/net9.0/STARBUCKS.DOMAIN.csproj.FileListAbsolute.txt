@@ -1,0 +1,11 @@
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\bin\Debug\net9.0\STARBUCKS.DOMAIN.deps.json
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\bin\Debug\net9.0\STARBUCKS.DOMAIN.dll
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\bin\Debug\net9.0\STARBUCKS.DOMAIN.pdb
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\STARBUCKS.DOMAIN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\STARBUCKS.DOMAIN.AssemblyInfoInputs.cache
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\STARBUCKS.DOMAIN.AssemblyInfo.cs
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\STARBUCKS.DOMAIN.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\STARBUCKS.DOMAIN.dll
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\refint\STARBUCKS.DOMAIN.dll
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\STARBUCKS.DOMAIN.pdb
+C:\Users\pc\Documents\ASPNET_APIIS\STARBUCKS\src\STARBUCKS.DOMAIN\obj\Debug\net9.0\ref\STARBUCKS.DOMAIN.dll
